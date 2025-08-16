@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人生果工作室 - 运用易经智慧解决人生烦恼</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">人生果工作室</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#about">关于我们</a></li>
+                    <li><a href="#services">服务项目</a></li>
+                    <li><a href="#consultation">在线算卦</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>运用易经智慧 解决人生烦恼</h2>
+            <p>让古老的智慧为您的现代生活指引方向</p>
+            <a href="#consultation" class="btn">立即解惑</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>关于我们</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>人生果工作室专注于运用易经智慧为现代人解决生活、工作、情感等方面的困扰。</p>
+                    <p>我们相信，易经作为中华文化的瑰宝，蕴含着深刻的人生哲理和宇宙规律。通过卜卦的方式，我们可以帮助您认清问题的本质，找到解决之道。</p>
+                    <p>我们的使命是传承和发扬易经文化，让更多人受益于这份古老的智慧，获得内心的平静与方向。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>服务项目</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>在线抽签</h3>
+                    <p>通过虚拟抽签方式获得卦象，方便快捷</p>
+                </div>
+                <div class="service-card">
+                    <h3>卦象解析</h3>
+                    <p>专业解读卦象含义，提供针对性建议</p>
+                </div>
+                <div class="service-card">
+                    <h3>人生指导</h3>
+                    <p>结合具体情况，提供长期人生规划建议</p>
+                </div>
+                <div class="service-card">
+                    <h3>数字人陪伴</h3>
+                    <p>24小时在线数字人，为您答疑解惑，提供情绪支持</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="consultation" class="consultation">
+        <div class="container">
+            <h2>在线算卦</h2>
+            <div class="consultation-form">
+                <form id="divination-form">
+                    <div class="form-group">
+                        <label for="question">请描述您遇到的问题：</label>
+                        <textarea id="question" name="question" placeholder="例如：工作发展、感情困扰、家庭问题等" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">抽签算卦</button>
+                </form>
+                <div id="result" class="result hidden">
+                    <h3>卦象解析</h3>
+                    <div id="hexagram" class="hexagram"></div>
+                    <div id="interpretation" class="interpretation"></div>
+                    <button id="new-reading" class="btn">再算一次</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>联系我们</h2>
+            <div class="contact-info">
+                <p>邮箱：contact@renshengguo.example.com</p>
+                <p>微信：reshengguo_yijing</p>
+                <p>地址：北京市朝阳区易经文化中心</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数字人聊天窗口 -->
+    <div id="chat-container" class="chat-container hidden">
+        <div class="chat-header">
+            <h3>智慧数字人</h3>
+            <button id="close-chat" class="close-btn">&times;</button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message">
+                您好！我是人生果工作室的智慧数字人，有什么烦恼可以和我聊聊，我会陪伴您一起面对困难。
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="请输入您的问题或感受...">
+            <button id="send-message" class="send-btn">发送</button>
+        </div>
+    </div>
+
+    <!-- 聊天按钮 -->
+    <button id="chat-toggle" class="chat-toggle">
+        💬
+    </button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 人生果工作室. 传承易经智慧，解决人生烦恼.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
